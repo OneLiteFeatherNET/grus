@@ -12,7 +12,7 @@ require (
 	k8s.io/api v0.36.7
 	k8s.io/apimachinery v0.36.7
 	k8s.io/client-go v0.36.7
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 	sigs.k8s.io/yaml v1.6.0
 )
 
