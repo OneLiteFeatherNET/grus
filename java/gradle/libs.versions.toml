@@ -3,7 +3,7 @@ jackson = "2.23.1"
 junit = "5.14.5"
 minestom = "2026.10.07-26.2"
 shadow = "9.6.1"
-velocity = "4.3.1"
+velocity = "4.4.0"
 
 [libraries]
 jackson-bom = { module = "com.fasterxml.jackson:jackson-bom", version.ref = "jackson" }
